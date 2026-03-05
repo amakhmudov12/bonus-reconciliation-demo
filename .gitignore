@@ -1,0 +1,7 @@
+credentials/
+*.json
+!package.json
+__pycache__/
+.streamlit/
+*.pyc
+.env
